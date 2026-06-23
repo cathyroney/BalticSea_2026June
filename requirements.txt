@@ -1,0 +1,7 @@
+matplotlib
+xarray
+netCDF4
+numpy
+pandas
+cartopy
+jupyter
